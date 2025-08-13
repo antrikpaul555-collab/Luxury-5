@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Antrik Chandra Paul - Luxury Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      padding: 10px 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+    }
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      display: flex;
+      justify-content: space-between;
+    }
+    .product {
+      width: 30%;
+      background-color: white;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      width: 100%;
+      bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Antrik Chandra Paul</h1>
+    <p>Luxury Shop</p>
+  </header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="container">
+    <div class="product">
+      <img src="https://via.placeholder.com/300" alt="Product 1" />
+      <h3>Product 1</h3>
+      <p>Description of Product 1</p>
+      <p>Price: $100</p>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300" alt="Product 2" />
+      <h3>Product 2</h3>
+      <p>Description of Product 2</p>
+      <p>Price: $200</p>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300" alt="Product 3" />
+      <h3>Product 3</h3>
+      <p>Description of Product 3</p>
+      <p>Price: $300</p>
+    </div>
+  </div>
+  <footer>
+    <p>&copy; 2025 Antrik Chandra Paul. All rights reserved.</p>
+  </footer>
+</body>
+</html>
